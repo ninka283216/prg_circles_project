@@ -1,0 +1,2 @@
+Pacient: P001
+Tep: 78
